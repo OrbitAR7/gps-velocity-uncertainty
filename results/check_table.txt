@@ -1,0 +1,9 @@
+not in the table: ['TONG']
+speed within 0.1 mm/yr: 99 of 99, uncertainty within 10%: 99
+median difference 0.000 mm/yr, median ratio of uncertainties 1.000
+VBCA mine -0.11 +- 0.46, laboratory -0.11 +- 0.46
+PENC mine 0.27 +- 0.46, laboratory 0.26 +- 0.46
+COLA mine -1.44 +- 0.49, laboratory -1.44 +- 0.49
+POVE mine -0.84 +- 0.64, laboratory -0.84 +- 0.64
+PDEL mine -2.26 +- 0.41, laboratory -2.26 +- 0.41
+SMEL mine -0.42 +- 0.35, laboratory -0.42 +- 0.35

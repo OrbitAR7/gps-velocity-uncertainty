@@ -1,0 +1,9 @@
+data/*
+!data/study.txt
+!data/chosen.txt
+!data/land.txt
+planning/
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store

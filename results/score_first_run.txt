@@ -1,0 +1,43 @@
+MAIN
+rule                      n   inside 95%, all          third with largest expected change   the other two thirds      log score   distance score   median half width: third, others
+as published            569    91.2 ( 86.1 to  95.1)     nan (  0.0 to   0.0)               91.2 ( 86.1 to  95.1)        nan        nan         nan, nan mm/yr
+same for all            569    94.6 ( 90.9 to  97.3)     nan (  0.0 to   0.0)               94.6 ( 90.9 to  97.3)        nan        nan         nan, nan mm/yr
+early years             569    93.5 ( 88.1 to  97.4)     nan (  0.0 to   0.0)               93.5 ( 88.1 to  97.4)        nan        nan         nan, nan mm/yr
+early years and place   569    93.3 ( 88.0 to  97.1)     nan (  0.0 to   0.0)               93.3 ( 88.0 to  97.1)        nan        nan         nan, nan mm/yr
+log score gain, same for all over as published: +nan (+nan to +nan)
+log score gain, early years over same for all: +nan (+nan to +nan)
+log score gain, early years over as published: +nan (+nan to +nan)
+log score gain, early years and place over early years: +nan (+nan to +nan)
+
+ONE STATION PER 5 DEGREE CELL
+rule                      n   inside 95%, all          third with largest expected change   the other two thirds      log score   distance score   median half width: third, others
+as published            108    87.0 ( 80.2 to  92.9)     nan (  0.0 to   0.0)               87.0 ( 80.2 to  92.9)        nan        nan         nan, nan mm/yr
+same for all            108    90.7 ( 85.3 to  95.5)     nan (  0.0 to   0.0)               90.7 ( 85.3 to  95.5)        nan        nan         nan, nan mm/yr
+early years             108    92.6 ( 87.5 to  96.9)     nan (  0.0 to   0.0)               92.6 ( 87.5 to  96.9)        nan        nan         nan, nan mm/yr
+early years and place   108    92.6 ( 87.5 to  96.9)     nan (  0.0 to   0.0)               92.6 ( 87.5 to  96.9)        nan        nan         nan, nan mm/yr
+log score gain, same for all over as published: +nan (+nan to +nan)
+log score gain, early years over same for all: +nan (+nan to +nan)
+log score gain, early years over as published: +nan (+nan to +nan)
+log score gain, early years and place over early years: +nan (+nan to +nan)
+
+MORE THAN 100 KM FROM ANY BUILDING STATION
+rule                      n   inside 95%, all          third with largest expected change   the other two thirds      log score   distance score   median half width: third, others
+as published            532    91.0 ( 85.9 to  94.9)     nan (  0.0 to   0.0)               91.0 ( 85.9 to  94.9)        nan        nan         nan, nan mm/yr
+same for all            532    94.5 ( 90.9 to  97.3)     nan (  0.0 to   0.0)               94.5 ( 90.9 to  97.3)        nan        nan         nan, nan mm/yr
+early years             532    93.2 ( 87.7 to  97.2)     nan (  0.0 to   0.0)               93.2 ( 87.7 to  97.2)        nan        nan         nan, nan mm/yr
+early years and place   532    93.0 ( 87.5 to  97.0)     nan (  0.0 to   0.0)               93.0 ( 87.5 to  97.0)        nan        nan         nan, nan mm/yr
+log score gain, same for all over as published: +nan (+nan to +nan)
+log score gain, early years over same for all: +nan (+nan to +nan)
+log score gain, early years over as published: +nan (+nan to +nan)
+log score gain, early years and place over early years: +nan (+nan to +nan)
+
+LATER UNCERTAINTY PREDICTED FROM THE EARLY ONE
+rule                      n   inside 95%, all          third with largest expected change   the other two thirds      log score   distance score   median half width: third, others
+as published            569    91.0 ( 85.6 to  95.0)     nan (  0.0 to   0.0)               91.0 ( 85.6 to  95.0)        nan        nan         nan, nan mm/yr
+same for all            569    94.9 ( 91.2 to  97.7)     nan (  0.0 to   0.0)               94.9 ( 91.2 to  97.7)        nan        nan         nan, nan mm/yr
+early years             569    93.3 ( 88.4 to  97.0)     nan (  0.0 to   0.0)               93.3 ( 88.4 to  97.0)        nan        nan         nan, nan mm/yr
+early years and place   569    92.8 ( 87.6 to  96.7)     nan (  0.0 to   0.0)               92.8 ( 87.6 to  96.7)        nan        nan         nan, nan mm/yr
+log score gain, same for all over as published: +nan (+nan to +nan)
+log score gain, early years over same for all: +nan (+nan to +nan)
+log score gain, early years over as published: +nan (+nan to +nan)
+log score gain, early years and place over early years: +nan (+nan to +nan)

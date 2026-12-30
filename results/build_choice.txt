@@ -1,0 +1,49 @@
+444 stations in 73 blocks
+as published: log score -2.145, inside 95% 92.1, half width 2.15
+yearly speed steps                   log score -1.641  gain on "same for all" +0.045 (-0.000 to +0.096)  inside 95% 95.9  half width 2.18
+yearly speed                         log score -1.641  gain on "same for all" +0.044 (-0.002 to +0.099)  inside 95% 96.2  half width 2.20
+s1 yearly speed                      log score -1.642  gain on "same for all" +0.044 (-0.002 to +0.097)  inside 95% 95.8  half width 2.22
+halves yearly speed steps            log score -1.643  gain on "same for all" +0.043 (-0.002 to +0.094)  inside 95% 95.7  half width 2.18
+s1 halves yearly speed               log score -1.644  gain on "same for all" +0.041 (-0.005 to +0.094)  inside 95% 95.6  half width 2.21
+halves yearly speed                  log score -1.645  gain on "same for all" +0.041 (-0.004 to +0.093)  inside 95% 95.7  half width 2.20
+yearly speed quake                   log score -1.645  gain on "same for all" +0.040 (-0.005 to +0.094)  inside 95% 95.7  half width 2.19
+s1 yearly speed steps                log score -1.645  gain on "same for all" +0.040 (-0.005 to +0.092)  inside 95% 95.6  half width 2.21
+yearly speed ice                     log score -1.646  gain on "same for all" +0.039 (-0.006 to +0.093)  inside 95% 95.5  half width 2.21
+s1 halves yearly speed steps         log score -1.648  gain on "same for all" +0.038 (-0.008 to +0.090)  inside 95% 95.3  half width 2.21
+halves yearly speed ice              log score -1.648  gain on "same for all" +0.038 (-0.007 to +0.089)  inside 95% 95.6  half width 2.20
+yearly speed ice quake               log score -1.648  gain on "same for all" +0.038 (-0.007 to +0.089)  inside 95% 95.5  half width 2.20
+halves yearly speed quake            log score -1.649  gain on "same for all" +0.037 (-0.008 to +0.089)  inside 95% 95.6  half width 2.19
+halves yearly speed ice quake        log score -1.651  gain on "same for all" +0.035 (-0.009 to +0.084)  inside 95% 95.5  half width 2.19
+s1 yearly                            log score -1.664  gain on "same for all" +0.021 (-0.012 to +0.060)  inside 95% 95.9  half width 2.34
+s1 speed                             log score -1.665  gain on "same for all" +0.021 (-0.029 to +0.067)  inside 95% 96.2  half width 2.37
+s1 halves speed                      log score -1.668  gain on "same for all" +0.018 (-0.031 to +0.062)  inside 95% 96.2  half width 2.38
+s1 speed steps                       log score -1.668  gain on "same for all" +0.017 (-0.034 to +0.063)  inside 95% 96.0  half width 2.36
+s1 halves yearly                     log score -1.668  gain on "same for all" +0.017 (-0.015 to +0.055)  inside 95% 95.6  half width 2.32
+s1 yearly steps                      log score -1.670  gain on "same for all" +0.016 (-0.018 to +0.054)  inside 95% 95.6  half width 2.33
+s1 halves speed steps                log score -1.671  gain on "same for all" +0.014 (-0.034 to +0.058)  inside 95% 96.1  half width 2.38
+halves speed                         log score -1.672  gain on "same for all" +0.014 (-0.031 to +0.054)  inside 95% 96.5  half width 2.53
+s1 halves yearly steps               log score -1.673  gain on "same for all" +0.013 (-0.020 to +0.048)  inside 95% 95.2  half width 2.32
+halves speed steps                   log score -1.674  gain on "same for all" +0.012 (-0.034 to +0.053)  inside 95% 96.4  half width 2.49
+speed steps                          log score -1.681  gain on "same for all" +0.005 (-0.036 to +0.042)  inside 95% 96.3  half width 2.57
+yearly steps                         log score -1.683  gain on "same for all" +0.002 (-0.027 to +0.031)  inside 95% 95.7  half width 2.39
+same for all                         log score -1.686  gain on "same for all" +0.000 (+0.000 to +0.000)  inside 95% 95.0  half width 2.84
+quake                                log score -1.686  gain on "same for all" -0.000 (-0.000 to +0.000)  inside 95% 95.0  half width 2.84
+steps                                log score -1.687  gain on "same for all" -0.002 (-0.005 to -0.000)  inside 95% 95.0  half width 2.83
+ice                                  log score -1.688  gain on "same for all" -0.003 (-0.006 to -0.001)  inside 95% 95.0  half width 2.83
+ice quake                            log score -1.689  gain on "same for all" -0.004 (-0.008 to -0.001)  inside 95% 95.0  half width 2.81
+halves yearly steps                  log score -1.691  gain on "same for all" -0.005 (-0.037 to +0.023)  inside 95% 95.4  half width 2.36
+halves                               log score -1.692  gain on "same for all" -0.007 (-0.015 to -0.002)  inside 95% 95.0  half width 2.80
+halves steps                         log score -1.693  gain on "same for all" -0.007 (-0.017 to -0.002)  inside 95% 95.1  half width 2.77
+s1                                   log score -1.694  gain on "same for all" -0.008 (-0.034 to +0.009)  inside 95% 95.6  half width 2.74
+speed                                log score -1.695  gain on "same for all" -0.010 (-0.048 to +0.026)  inside 95% 96.4  half width 2.67
+yearly quake                         log score -1.696  gain on "same for all" -0.011 (-0.037 to +0.013)  inside 95% 95.1  half width 2.50
+s1 steps                             log score -1.697  gain on "same for all" -0.011 (-0.038 to +0.007)  inside 95% 95.6  half width 2.73
+s1 halves                            log score -1.698  gain on "same for all" -0.013 (-0.040 to +0.005)  inside 95% 95.6  half width 2.69
+halves yearly quake                  log score -1.699  gain on "same for all" -0.014 (-0.046 to +0.013)  inside 95% 95.4  half width 2.48
+yearly                               log score -1.701  gain on "same for all" -0.016 (-0.041 to +0.006)  inside 95% 94.7  half width 2.52
+yearly ice quake                     log score -1.702  gain on "same for all" -0.017 (-0.041 to +0.003)  inside 95% 94.7  half width 2.51
+halves yearly                        log score -1.703  gain on "same for all" -0.017 (-0.049 to +0.005)  inside 95% 95.2  half width 2.52
+s1 halves steps                      log score -1.704  gain on "same for all" -0.018 (-0.044 to -0.002)  inside 95% 95.4  half width 2.66
+yearly ice                           log score -1.705  gain on "same for all" -0.019 (-0.043 to -0.001)  inside 95% 94.6  half width 2.53
+halves yearly ice quake              log score -1.707  gain on "same for all" -0.021 (-0.051 to -0.001)  inside 95% 94.8  half width 2.49
+halves yearly ice                    log score -1.708  gain on "same for all" -0.022 (-0.050 to -0.004)  inside 95% 94.7  half width 2.54

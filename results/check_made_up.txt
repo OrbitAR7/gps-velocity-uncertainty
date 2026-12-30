@@ -1,0 +1,4 @@
+plain fit      inside 95%: 16.8%, inside 68%: 8.8%, mean squared 96.62, early speed off by 1.13 mm/yr, stated 0.15
+flicker noise  inside 95%: 94.2%, inside 68%: 69.2%, mean squared 1.05, early speed off by 0.97 mm/yr, stated 0.85
+MIDAS          inside 95%: 96.8%, inside 68%: 71.2%, mean squared 0.87, early speed off by 1.22 mm/yr, stated 1.53
+400 made-up series, true speed 2 mm/yr, counting error about 1.1 points
